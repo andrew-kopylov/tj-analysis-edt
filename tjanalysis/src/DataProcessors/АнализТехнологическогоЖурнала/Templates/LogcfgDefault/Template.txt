@@ -211,7 +211,7 @@
 			<eq property="name" value="TLOCK"/>
 			<eq property="escalating" value="true"/>
 		</event>
-		<property name="all"/>            
+		<property name="all"/>
 	</log>	
 
 	<log location="%log-path%\locks-long" history="120">
