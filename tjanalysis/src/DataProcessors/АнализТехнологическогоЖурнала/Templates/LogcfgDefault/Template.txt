@@ -175,6 +175,7 @@
 			<gt property="duration" value="50"/>
 		</event>
 		<property name="p:processName"/>
+		<property name="t:connectID"/>
 		<property name="Usr"/>
 		<property name="Context"/>
 		<property name="Rows"/>
@@ -187,6 +188,7 @@
 			<gt property="duration" value="200"/>
 		</event>
 		<property name="p:processName"/>
+		<property name="t:connectID"/>
 		<property name="Usr"/>
 		<property name="Context"/>
 		<property name="Rows"/>
